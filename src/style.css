@@ -1,0 +1,34 @@
+/* ── Design Tokens ─────────────────────────────────────── */
+:root {
+  --clr-sand:    #F5F0E8;
+  --clr-dusk:    #1A1A2E;
+  --clr-ocean:   #2D6A8F;
+  --clr-seafoam: #4ECDC4;
+  --clr-warm:    #E8DDD0;
+  --clr-muted:   #6B7280;
+  --clr-danger:  #C0392B;
+  --clr-gold:    #D4A843;
+  --clr-white:   #FFFFFF;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+
+  --radius-card: 14px;
+  --shadow-card: 0 2px 12px rgba(26,26,46,0.09), 0 1px 3px rgba(26,26,46,0.05);
+  --shadow-hover: 0 8px 32px rgba(26,26,46,0.14), 0 2px 8px rgba(26,26,46,0.08);
+
+  --transition: 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Reset ─────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--clr-sand);
+  color: var(--clr-dusk);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
